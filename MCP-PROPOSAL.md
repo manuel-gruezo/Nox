@@ -19,3 +19,7 @@ The first acceptance test would use an inert backend to exercise tool discovery,
 ## Feedback requested
 
 Would an opt-in local interface like this fit LidAwake? In particular, should an initial contribution include closed-lid sessions, or start with read-only status so maintainers can evaluate the interface first?
+
+## License
+
+This proposal is available under the [MIT License](LICENSE). The original LidAwake copyright notice remains in that file.
